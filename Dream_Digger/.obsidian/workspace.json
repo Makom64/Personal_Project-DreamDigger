@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Docs/WorkLogs/26년_11월/4주차/261126_작업일지.md",
+                "file": "Docs/WorkLogs/26년_12월/3주차/261216_작업일지.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "261126_작업일지"
+              "title": "261216_작업일지"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "f91fe41f01e45f1f",
@@ -188,6 +189,22 @@
   },
   "active": "9a56b1a28589d2f5",
   "lastOpenFiles": [
+    "Temp/UnityTempFile-308b10e368ac81246916945460d350f3",
+    "Temp/UnityTempFile-be02b3600b6b35142b026a82200969d1",
+    "Temp/UnityTempFile-6280337c26854bc4c941dd5ccb12d1db",
+    "Temp/UnityTempFile-f4f211e444a15b34c9f276d8746bb6d5",
+    "Docs/WorkLogs/26년_12월/3주차/무제.md",
+    "Docs/WorkLogs/26년_12월/3주차/261216_작업일지.md",
+    "Docs/Project_Planning/Plans/플레이어 기획서.md",
+    "Docs/WorkLogs/26년_12월/3주차",
+    "Docs/WorkLogs/26년_12월",
+    "Docs/Project_Planning/Plans/타일맵 기획서.md",
+    "Docs/Project_Planning/Plans/자원 기획서.md",
+    "Docs/Project_Planning/Plans/기초 기획서.md",
+    "Docs/Project_SetUp/프로젝트 기획.md",
+    "Docs/Project_SetUp/첨부파일/Pasted image 20261103102643.png",
+    "Docs/WorkLogs/26년_11월/3주차/261115_작업일지.md",
+    "Docs/WorkLogs/26년_11월/4주차/261126_작업일지.md",
     "Docs/WorkLogs/26년_11월/4주차/261122_작업일지.md",
     "Docs/WorkLogs/26년_11월/3주차/261121_작업일지.md",
     "Docs/WorkLogs/26년_11월/3주차/261120_작업일지.md",
@@ -195,22 +212,15 @@
     "Docs/WorkLogs/26년_11월/3주차/261118_작업일지.md",
     "Docs/WorkLogs/26년_11월/3주차/261117_작업일지.md",
     "Docs/WorkLogs/26년_11월/3주차/261116_작업일지.md",
-    "Docs/WorkLogs/26년_11월/3주차/261115_작업일지.md",
     "Docs/WorkLogs/26년_11월/2주차/261114_작업일지.md",
     "Docs/WorkLogs/26년_11월/2주차/261113_작업일지.md",
     "Docs/WorkLogs/26년_11월/2주차/261112_작업일지.md",
     "Docs/WorkLogs/26년_11월/2주차/261110_작업일지.md",
-    "Docs/WorkLogs/26년_11월/4주차/261126_작업일지.md",
     "Temp/UnityTempFile-3671ab1264529944c8079f751fc01c10",
     "Temp/UnityTempFile-a5f3708728e4a4745a2e9936044c6ab9",
     "Temp/UnityTempFile-73c1b6dabd5baea40a94ddf9d0815aa7",
     "Library/TempArtifacts/Extra/aeabac32f212a0a4a92a71cf6d73003a.info",
     "Library/Search/propertyDatabase.db_babb6831e00a4103b20191c8d62bd00e_temp",
-    "Library/ProtocolInstance.json",
-    "Temp/UnityTempFile-0a90db9dc61c75e49aae0bb3d528ba2e",
-    "Temp/UnityTempFile-a82977746000e86448e106015f49bdb2",
-    "Library/Bee/TundraBuildState.state",
-    "Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.ref.dll",
     "Docs/WorkLogs/26년_11월/2주차/261108_작업일지.md",
     "Docs/WorkLogs/26년_11월/1주차/261105_작업일지.md",
     "Docs/Temp/우리의_마음.png",
@@ -227,20 +237,11 @@
     "Assets/Sprites/TempSprites/New Piskel (1).png",
     "Assets/Sprites/PlayerAnim/TempRun.png",
     "Assets/Sprites/PlayerAnim/TempIdle.png",
-    "Assets/Sprites/PlayerAnim/TempFly.png",
     "Docs/개발_프로세스_도식화.canvas",
     "Docs/Project_Setup.canvas",
     "Docs/Project_Planning_Diag.canvas",
     "Docs/GroundRule.md",
-    "Docs/Project_Presentation/발표_초안.md",
-    "Docs/Project_SetUp/프로젝트 기획.md",
-    "CLAUDE.md",
     "Docs/Temp/맵, 자원 자동 생성 도식화.canvas",
-    "Docs/Temp/메모1.md",
-    "Docs/Temp/메모2.md",
-    "Docs/Temp/플레이어 상태 도식화.canvas",
-    "Docs/Templates/PullRequestTemplate.md",
-    "Docs/Templates/WorkLogTemplate.md",
-    "Docs/Project_Planning/Plans/타일맵 기획서.md"
+    "Docs/Temp/플레이어 상태 도식화.canvas"
   ]
 }
